@@ -1,2 +1,2 @@
 # KURS-PYTHON
-Kurs od 0
+KURS OD 0
